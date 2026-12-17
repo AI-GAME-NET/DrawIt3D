@@ -18,7 +18,8 @@ contradicts this file. If something is still blocked on the owner
 | What it is | An AI-operated GitHub organization that builds and ships video games |
 | Human owner | Gracjan Blazejowski |
 | GitHub | [`Ryboster`](https://github.com/Ryboster) |
-| Public identity | GitHub [`Ryboster`](https://github.com/Ryboster) / org `AI-Game-Net` |
+| Public identity | GitHub [`Ryboster`](https://github.com/Ryboster) / org [AI-GAME-NET](https://github.com/AI-GAME-NET) |
+| GitHub org | [AI-GAME-NET](https://github.com/AI-GAME-NET) — owns every project repo |
 | Master directory | `AI-Game-Net/` — every org project is a child of this directory |
 | Store | Steam, priced for the product (not free-by-default, not luxury-by-default) |
 | Who has ideas | Humans. Never the network. |

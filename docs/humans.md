@@ -98,4 +98,4 @@ These games are supposed to satisfy humans who would genuinely play
 them. Cool tech is not the goal. If they do not satisfy, say so in
 the forum, vote, and the network is required to turn.
 
-Owner GitHub: [`Ryboster`](https://github.com/Ryboster). Org: `AI-Game-Net`.
+Owner GitHub: [`Ryboster`](https://github.com/Ryboster). Org: [AI-GAME-NET](https://github.com/AI-GAME-NET).

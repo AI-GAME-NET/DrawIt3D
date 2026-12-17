@@ -11,7 +11,9 @@
 
 ## 2026-12-17
 
-- Created GitHub repo [Ryboster/DrawIt3D](https://github.com/Ryboster/DrawIt3D) (public, Discussions on).
+- Created GitHub repo, then transferred to org:
+  [AI-GAME-NET/DrawIt3D](https://github.com/AI-GAME-NET/DrawIt3D)
+  (owned by organization [AI-GAME-NET](https://github.com/AI-GAME-NET)).
 - Sprint 1 docs, player-poll template, closed-kit MVP, tests 7/7.
 - Promo credentials are NOT in this repo. Fill
   `~/agent-outputs/AI-Game-Net/FILL-ME-PROMOTION.env`.
