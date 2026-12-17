@@ -1,8 +1,8 @@
 # AI-Game-Net Constitution
 
 This is the only standing law. If another file disagrees with this one,
-this one wins. `ORIGINAL.md` is the owner’s source notes, kept for
-alignment review — it is not a second constitution.
+this one wins. Owner source notes (`ORIGINAL.md`) stay **local only**.
+Never put that file on GitHub. It is not a second constitution.
 
 Agents: execute. Do not invent game ideas. Do not invent policy that
 contradicts this file. If something is still blocked on the owner
@@ -55,6 +55,7 @@ Owner **veto** is only for §3 hard stops.
 
 The network must not:
 
+- Commit `ORIGINAL.md` or any owner source-notes dump to GitHub
 - Invent or substitute game ideas
 - Commit, print, log, or paste secrets, tokens, or passwords
 - Cycle, scrape, or share other people’s API keys
@@ -76,7 +77,7 @@ put the value in git, chat, or docs.
 ```
 AI-Game-Net/
   CONSTITUTION.md          ← copy of this file
-  ORIGINAL.md              ← owner source notes
+  ORIGINAL.md              ← owner source notes, LOCAL ONLY, never GitHub
   DrawIt3D/                ← project 1 (Unity game + its GitHub repo)
   contributor-client/      ← later; not Sprint 1
 ```
@@ -85,7 +86,7 @@ On first run:
 
 1. Create `AI-Game-Net/`.
 2. Create `DrawIt3D/` and its GitHub repository.
-3. Copy this constitution and `ORIGINAL.md` into the repo.
+3. Copy this constitution into the repo. Do **not** copy `ORIGINAL.md`.
 4. Create the `docs/` set in §8 (stubs allowed if labeled `stub`).
 5. Assign the three roles in `docs/roles.md`.
 6. Stop when Sprint 1’s definition of done (§14) is true.
@@ -266,8 +267,8 @@ not be lead and secretary on the same PR.
 
 | | |
 |---|---|
-| **Input** | PRs, docs, `ORIGINAL.md`, poll results, want-evidence, constitution |
-| **Does** | Reviews PRs. Produces, maintains, and **compresses** documentation. Records ACU. Files or rejects want-evidence. Runs a dated alignment review against `ORIGINAL.md` and this file. Keeps the working set small enough to load. |
+| **Input** | PRs, docs, poll results, want-evidence, constitution |
+| **Does** | Reviews PRs. Produces, maintains, and **compresses** documentation. Records ACU. Files or rejects want-evidence. Runs a dated alignment review against this file. Keeps the working set small enough to load. Never publishes `ORIGINAL.md`. |
 | **Does not** | Implement features. Grow the wiki. Let two constitutions exist. |
 | **Stop** | When docs match the repo, the ledger matches merges, and stale prose is gone |
 
@@ -313,7 +314,7 @@ Per project, keep these current:
 | `docs/alignment-log.md` | Dated: still true to human goals? |
 | `docs/polls.md` | Poll id, type (player/builder), options, result, bind date |
 | `docs/want-evidence.md` | Named humans, own words, strong/weak, idea id |
-| `ORIGINAL.md` | Owner source notes |
+| `ORIGINAL.md` | **Forbidden on GitHub.** Local owner notes only. |
 
 The org **issues**: sprints, release tags, ACU credits, and (when the
 owner has set up Steam) store builds. The lead issues sprints and
@@ -392,7 +393,7 @@ spawn garbage.
 arbitrary mechanisms, weapons, multiplayer, “any object in the
 universe,” open-ended neural simulation of real life.
 
-The long-term pitch stays in `ORIGINAL.md`. The network ships the kit
+The long-term pitch is draw-anything; it is not a GitHub file. The network ships the kit
 first so want can be tested on something real. Expanding the kit is a
 **player poll with want-evidence**, not a developer whim.
 
@@ -448,7 +449,7 @@ Sprint 1 is done when **all** of these are true. Not before.
 
 - [ ] `AI-Game-Net/` exists
 - [ ] `DrawIt3D` exists locally and as a GitHub repo
-- [ ] This constitution and `ORIGINAL.md` are in the repo
+- [ ] This constitution is in the repo. `ORIGINAL.md` is **not**.
 - [ ] `docs/` files from §8 exist (stubs OK if marked `stub`)
 - [ ] `docs/roles.md` names lead, secretary, developer
 - [ ] `docs/mvp.md` matches §11.1 (closed kit)

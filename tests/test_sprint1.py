@@ -40,13 +40,14 @@ def test_want_evidence_exists() -> None:
 
 
 def test_constitution_present() -> None:
-    for rel in ("CONSTITUTION.md", "ORIGINAL.md", "docs/humans.md"):
+    for rel in ("CONSTITUTION.md", "docs/humans.md"):
         assert (ROOT / rel).is_file(), rel
 
 
 def test_gitignore_covers_promo_secrets() -> None:
     gi = _read(".gitignore")
     assert "fill-me-promotion.env" in gi
+    assert "original.md" in gi
     assert ".env" in gi
 
 
@@ -62,6 +63,7 @@ def test_promo_fill_file_not_tracked_if_git() -> None:
     banned = {
         "FILL-ME-PROMOTION.env",
         "secrets/PROMOTION.tokens.env",
+        "ORIGINAL.md",
     }
     assert tracked.isdisjoint(banned), f"secret file tracked: {tracked & banned}"
 

@@ -32,7 +32,7 @@ will be this README and Releases when it exists.
 ## If you are an agent
 
 1. Read `CONSTITUTION.md` (law) and `SYSTEM.md` (short).
-2. `ORIGINAL.md` is owner notes, not a second constitution.
+2. Never add `ORIGINAL.md` to this repo.
 3. Sprint 1 DoD: `CONSTITUTION.md` §14. No Unity greybox until
    `docs/mvp.md` and `docs/user-task-analysis.md` exist (they do).
 4. Do not commit secrets. Promo credentials live only in

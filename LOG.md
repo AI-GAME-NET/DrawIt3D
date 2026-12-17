@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-17 (ORIGINAL.md ban)
+
+- Removed `ORIGINAL.md` from the GitHub repo and git history.
+- Forbidden to re-add. Local notes only.
+
 ## 2026-12-17 (later still)
 
 - Linked every `Ryboster` mention to https://github.com/Ryboster.

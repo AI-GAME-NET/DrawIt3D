@@ -1,4 +1,6 @@
 # secrets — never commit filled credentials
+ORIGINAL.md
+**/ORIGINAL.md
 FILL-ME-PROMOTION.env
 **/FILL-ME-PROMOTION.env
 secrets/PROMOTION.tokens.env
