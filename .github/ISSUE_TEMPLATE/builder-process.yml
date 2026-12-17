@@ -1,0 +1,14 @@
+name: Builder process
+description: Tooling, docs, board — cannot pick the game.
+title: "[builder] "
+labels: ["builder"]
+body:
+  - type: markdown
+    attributes:
+      value: This does **not** bind game ideas. Player poll instead.
+  - type: textarea
+    id: ask
+    attributes:
+      label: What process/tooling needs to change?
+    validations:
+      required: true

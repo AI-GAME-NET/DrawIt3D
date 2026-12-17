@@ -1,0 +1,39 @@
+name: Player poll
+description: Vote on a game idea or feature. Only if you would play.
+title: "[player-poll] "
+labels: ["player-poll"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This binds the builders **only** if it is a player poll with
+        want-evidence. If you would not play the game, do not vote here.
+        Use a normal issue for process/tooling.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea (from humans, not a model)
+      placeholder: What should we build or change?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options (from people)
+      placeholder: |
+        A)
+        B)
+        C)
+    validations:
+      required: true
+  - type: textarea
+    id: want
+    attributes:
+      label: Would you play this tonight? Why? (your own words)
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Want-evidence id (if one exists)
+      placeholder: W1

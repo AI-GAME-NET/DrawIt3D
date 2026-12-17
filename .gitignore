@@ -1,0 +1,40 @@
+# secrets — never commit filled credentials
+FILL-ME-PROMOTION.env
+**/FILL-ME-PROMOTION.env
+secrets/PROMOTION.tokens.env
+.env
+.env.*
+!.env.example
+!secrets/PROMOTION.tokens.env.example
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.pidb
+*.boh
+*.pdb
+crashlytics-buildid.txt
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb.meta
+*.pdb.meta
+
+# OS
+.DS_Store
+Thumbs.db
