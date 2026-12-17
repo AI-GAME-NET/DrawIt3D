@@ -367,7 +367,7 @@ This client is **not** Sprint 1.
 | | |
 |---|---|
 | Engine | Unity, 3D |
-| Human idea (hypothesis until want-evidence exists) | Draw something; it appears in the world; you can use it |
+| Human idea (hypothesis until want-evidence exists) | Draw something; it appears in the world; you can use it. **Origin:** owner Gracjan Blazejowski (`Ryboster`) came up with this first idea to start the network. Later ideas come from the player forum/poll, not from the model. |
 | Long-term aim | Broader drawing → richer use |
 | **MVP (bound — this is what you build first)** | A room. A draw surface. A spawn. A **closed** object kit. |
 

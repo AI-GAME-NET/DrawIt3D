@@ -79,10 +79,15 @@ needed does.
 
 ## First game
 
-**DrawIt3D** (Unity). Founder hypothesis, until people prove they want
-it: draw a thing, it shows up, you can use it. First slice is a room
-and a closed kit (box, chair, table, ball, ramp) — so want can be
-tested on something that actually works.
+**DrawIt3D** (Unity). To start the network, the owner (Gracjan
+Blazejowski / `Ryboster`) came up with this first idea: draw a thing,
+it shows up, you use it. That is how the process began — one human
+idea, not a model pitch.
+
+It is still a hypothesis until other people prove they want it. First
+slice is a room and a closed kit (box, chair, table, ball, ramp) — so
+want can be tested on something that actually works. The next ideas
+come from you, via the forum and player poll.
 
 If you would not play that, say so. If you would, say *why* in your
 words. That evidence is what allows the network to keep going.

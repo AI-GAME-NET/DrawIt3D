@@ -5,6 +5,9 @@ AI does not invent the game. You do.
 
 Draw something. It appears in the world. You use it.
 
+The owner came up with this first idea to start the process. After
+that, humans in the forum steer. The network does not invent games.
+
 Long-term idea: draw anything. **What we are building first:** a room
 and a closed kit (box, chair, table, ball, ramp) so the thing you draw
 actually works — sit, push, stack, roll, walk.

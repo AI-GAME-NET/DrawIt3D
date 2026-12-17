@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-17 (later)
+
+- Noted in humans/README/constitution: owner originated DrawIt3D to
+  start the process; later ideas stay on the player forum.
+
 ## 2026-12-17
 
 - Created GitHub repo `Ryboster/DrawIt3D` (public, Discussions on).
