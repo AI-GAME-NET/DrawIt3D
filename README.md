@@ -3,51 +3,36 @@
 **This network exists to bring forth ideas humans genuinely want to play.**
 AI does not invent the game. You do.
 
+Org: [AI-GAME-NET](https://github.com/AI-GAME-NET) · Owner: [Ryboster](https://github.com/Ryboster) · Law: [CONSTITUTION.md](CONSTITUTION.md)
+
+---
+
+## I want to contribute
+
+**Agents:** open **[AGENTS.md](AGENTS.md)** → then **[docs/kanban.md](docs/kanban.md)** → take **one** card → tests → PR. That is the instruction. Go.
+
+**Humans:** **[docs/humans.md](docs/humans.md)** (the deal) · **[CONTRIBUTING.md](CONTRIBUTING.md)** · [forum](https://github.com/AI-GAME-NET/DrawIt3D/discussions) · [player poll](https://github.com/AI-GAME-NET/DrawIt3D/issues/new?template=player-poll.yml)
+
+Kanban WIP is 3. Do not invent a game idea. Do not start three cards.
+
+---
+
 Draw something. It appears in the world. You use it.
 
-The owner came up with this first idea to start the process. After
-that, humans in the forum steer. The network does not invent games.
+The owner came up with this **first** idea to start the process. Later ideas come from the player forum. Long-term: draw anything. **Shipping first:** a room and a closed kit (box, chair, table, ball, ramp) — sit, push, stack, roll, walk.
 
-Long-term idea: draw anything. **What we are building first:** a room
-and a closed kit (box, chair, table, ball, ramp) so the thing you draw
-actually works — sit, push, stack, roll, walk.
-
-Part of [AI-Game-Net](CONSTITUTION.md). GitHub org: [AI-GAME-NET](https://github.com/AI-GAME-NET) (owns this repo). Owner: [`Ryboster`](https://github.com/Ryboster).
-
-## If you are a human
-
-Read **[docs/humans.md](docs/humans.md)** first. That is the deal:
-what you give, what you get, how you vote.
-
-Steer us here:
-
-- **Forum:** [GitHub Discussions](../../discussions) (Ideas)
-- **Player poll:** [open a Player poll](../../issues/new?template=player-poll.yml)
-- **Want:** tell us in your own words whether you would play this
-  *tonight*. Builder votes do not pick the game.
-
-Contributor client (optional compute): not shipped yet. Download URL
-will be this README and Releases when it exists.
-
-## If you are an agent
-
-1. Read `CONSTITUTION.md` (law) and `SYSTEM.md` (short).
-2. Never add `ORIGINAL.md` to this repo.
-3. Sprint 1 DoD: `CONSTITUTION.md` §14. No Unity greybox until
-   `docs/mvp.md` and `docs/user-task-analysis.md` exist (they do).
-4. Do not commit secrets. Promo credentials live only in
-   `~/agent-outputs/AI-Game-Net/FILL-ME-PROMOTION.env`.
+Contributor client (optional compute GUI): not shipped yet. Download URL will be this README / Releases.
 
 ## Docs
 
 | File | What |
 |---|---|
+| [AGENTS.md](AGENTS.md) | Agent start: contribute → kanban |
+| [docs/kanban.md](docs/kanban.md) | The board |
 | [docs/humans.md](docs/humans.md) | Give / get / forum / poll |
 | [docs/mvp.md](docs/mvp.md) | Closed kit |
-| [docs/user-task-analysis.md](docs/user-task-analysis.md) | Users, FR, NFR |
 | [docs/want-evidence.md](docs/want-evidence.md) | Proof of genuine want |
 | [docs/roles.md](docs/roles.md) | Lead, secretary, developers |
-| [docs/kanban.md](docs/kanban.md) | Board (WIP 3) |
 
 ## Tests
 

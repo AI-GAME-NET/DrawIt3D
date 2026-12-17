@@ -29,8 +29,9 @@ def test_not_shipping_anything_as_mvp() -> None:
 
 
 def test_humans_and_readme_ban_model_ideas() -> None:
-    blob = _read("README.md") + _read("docs/humans.md")
+    blob = _read("README.md") + _read("docs/humans.md") + _read("AGENTS.md")
     assert "does not invent" in blob or "do not invent" in blob
+    assert "kanban" in blob
     assert "want" in blob
 
 
@@ -40,7 +41,7 @@ def test_want_evidence_exists() -> None:
 
 
 def test_constitution_present() -> None:
-    for rel in ("CONSTITUTION.md", "docs/humans.md"):
+    for rel in ("CONSTITUTION.md", "docs/humans.md", "AGENTS.md", "docs/kanban.md"):
         assert (ROOT / rel).is_file(), rel
 
 

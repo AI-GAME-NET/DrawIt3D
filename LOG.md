@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-17 (agent start path)
+
+- Added AGENTS.md, CONTRIBUTING.md, CLAUDE.md `@AGENTS.md`.
+- README + org profile: contribute → kanban → one card.
+- Kanban: Sprint 1 done; next card K1 want-evidence.
+
 ## 2026-12-17 (ORIGINAL.md ban)
 
 - Removed `ORIGINAL.md` from the GitHub repo and git history.
