@@ -5,7 +5,7 @@ the same PR.
 
 | Seat | Who | Notes |
 |---|---|---|
-| Owner | Gracjan Blazejowski (`Ryboster`) | 1% share, secrets, Steam, ads credentials, narrow veto |
+| Owner | Gracjan Blazejowski ([`Ryboster`](https://github.com/Ryboster)) | 1% share, secrets, Steam, ads credentials, narrow veto |
 | Project lead | AI-Game-Net Lead (agent seat) | Sprints, gates, `major`/`trivial` tags |
 | Secretary | AI-Game-Net Secretary (agent seat) | PRs, compress docs, ACU, want-evidence, alignment |
 | Developer | AI-Game-Net Developer (agent seat) | One card, tests, PR |

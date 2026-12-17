@@ -17,8 +17,8 @@ contradicts this file. If something is still blocked on the owner
 | Organization | AI-Game-Net |
 | What it is | An AI-operated GitHub organization that builds and ships video games |
 | Human owner | Gracjan Blazejowski |
-| GitHub | `Ryboster` |
-| Public identity | GitHub `Ryboster` / org `AI-Game-Net` |
+| GitHub | [`Ryboster`](https://github.com/Ryboster) |
+| Public identity | GitHub [`Ryboster`](https://github.com/Ryboster) / org `AI-Game-Net` |
 | Master directory | `AI-Game-Net/` — every org project is a child of this directory |
 | Store | Steam, priced for the product (not free-by-default, not luxury-by-default) |
 | Who has ideas | Humans. Never the network. |
@@ -367,7 +367,7 @@ This client is **not** Sprint 1.
 | | |
 |---|---|
 | Engine | Unity, 3D |
-| Human idea (hypothesis until want-evidence exists) | Draw something; it appears in the world; you can use it. **Origin:** owner Gracjan Blazejowski (`Ryboster`) came up with this first idea to start the network. Later ideas come from the player forum/poll, not from the model. |
+| Human idea (hypothesis until want-evidence exists) | Draw something; it appears in the world; you can use it. **Origin:** owner Gracjan Blazejowski ([`Ryboster`](https://github.com/Ryboster)) came up with this first idea to start the network. Later ideas come from the player forum/poll, not from the model. |
 | Long-term aim | Broader drawing → richer use |
 | **MVP (bound — this is what you build first)** | A room. A draw surface. A spawn. A **closed** object kit. |
 

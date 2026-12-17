@@ -5,7 +5,7 @@
 1. **Players** who want to make a thing and use it in a 3D space.
 2. **Idea-authors** in the forum who would play, not only watch AI.
 3. **Compute contributors** (optional) running the client later.
-4. **Owner** (`Ryboster`) — veto and store, not the idea monopoly.
+4. **Owner** ([`Ryboster`](https://github.com/Ryboster)) — veto and store, not the idea monopoly.
 
 ## Expectations
 

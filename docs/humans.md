@@ -80,7 +80,7 @@ needed does.
 ## First game
 
 **DrawIt3D** (Unity). To start the network, the owner (Gracjan
-Blazejowski / `Ryboster`) came up with this first idea: draw a thing,
+Blazejowski / [`Ryboster`](https://github.com/Ryboster)) came up with this first idea: draw a thing,
 it shows up, you use it. That is how the process began — one human
 idea, not a model pitch.
 
@@ -98,4 +98,4 @@ These games are supposed to satisfy humans who would genuinely play
 them. Cool tech is not the goal. If they do not satisfy, say so in
 the forum, vote, and the network is required to turn.
 
-Owner GitHub: `Ryboster`. Org: `AI-Game-Net`.
+Owner GitHub: [`Ryboster`](https://github.com/Ryboster). Org: `AI-Game-Net`.

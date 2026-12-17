@@ -12,7 +12,7 @@ Long-term idea: draw anything. **What we are building first:** a room
 and a closed kit (box, chair, table, ball, ramp) so the thing you draw
 actually works — sit, push, stack, roll, walk.
 
-Part of [AI-Game-Net](CONSTITUTION.md). Owner: GitHub `Ryboster`.
+Part of [AI-Game-Net](CONSTITUTION.md). Owner: GitHub [`Ryboster`](https://github.com/Ryboster).
 
 ## If you are a human
 
